@@ -1,4 +1,5 @@
 import os, sys
+# Revision: warning label kept to one sentence inside the length gate.
 ENTRY = 'WARNING: This human runs on 4% battery, dismisses every low-power alert, then blames the nearest machine when it shuts down mid-sentence — do not shake, feed, or ask it to decide anything.'
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
